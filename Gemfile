@@ -44,7 +44,7 @@ gem "image_processing", "~> 1.2"
 gem "acts_as_tenant", "~> 1.0"
 
 # AI/LLM API client (unified)
-gem "ruby_llm", "~> 1.3"
+gem "ruby_llm", "~> 1.14"
 
 # HTTP client for web browsing tool
 gem "faraday", "~> 2.0"
